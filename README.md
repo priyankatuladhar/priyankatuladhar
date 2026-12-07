@@ -9,7 +9,7 @@
 </h1>
 </div>
 
-
+<!--
 ### 👩‍💻 About Me
 
 ```yaml
@@ -41,7 +41,6 @@ When Idle: ["Casual Gaming 🕹️", "Chilling & Listening to Music 🎧"]
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 </p>
-<!--
 <>### 🎆 Here is 1 snake 
 <!--
 <p align="center">
